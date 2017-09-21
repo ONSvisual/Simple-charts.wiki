@@ -1,6 +1,6 @@
 # Instructions for creating a responsive horizontal clustered bar chart
-![](https://user-images.githubusercontent.com/2945099/30682941-65d18676-9ea3-11e7-831d-ca6b441b7acb.png)
-![](https://user-images.githubusercontent.com/2945099/30682942-65f5e0f2-9ea3-11e7-9350-94c5924d15ec.png)
+![screenshot-2017-9-21 cluster horizontal](https://user-images.githubusercontent.com/2945099/30720298-c2fcc916-9f1e-11e7-95cd-1ec06acf062e.png)
+
 The files for each chart should be of the following format:
 
 ![image1](https://user-images.githubusercontent.com/2945099/30038486-1e58ac22-91bd-11e7-8356-96fd6a65c33d.png)
@@ -40,9 +40,32 @@ where data.csv is the name of the data file, must be in csv form
 "colour_palette": [ "#274796" , "pink", "#E73F40", "#7BCAE2" ],
 ```
 specifies the colour to draw the bars. See the [Style.ons on colour](https://style.ons.gov.uk/category/data-visualisation/using-colours/) for guidance. 
+`"dateFormat":"%Y-%y",` Tell the chart what format to expect the numbers in the csv to be interpreted at dates.
 ```
 "legendLabels" :[ "Education for under-fives" , "Primary education" , "Secondary education" , "Tertiary education" ],
 ```
 These are the labels for the legend.
 
 `"legendStyle":` can either be `"rect"` for rectangles or blank where it will draw squares
+```
+"sourceText":["Source information"],
+"sourceURL":["http://www.ons.gov.uk/ons"],
+```
+Tell what words to make the source and where to link that too. 
+
+Annotation can be added in `annotationChart` with `annotationBullet` for annotation that appear as bullet points in the mobile view. Use double spaces to cause a line break. `annotationXY` tell where to plot the annotations and take an array of a x-position, y-position. `annotationAlign` tells it how to align the annotation and takes the same options as [text-anchor](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/text-anchor) attribute of SVG. In total this could look like
+```
+"annotationChart": ["The proportion of spending on each education category  has remained broadly stable over the past five years"],
+"annotationBullet": ["annotationBullet1"],
+"annotationXY":[[30, "2013-14"]],
+"annotationAlign":["start"],
+```
+Circles can be added by setting `circles` to be true. `annotationCXCY` then takes an array of arrays with values [X,Y] where the circles need to go.
+
+`"xAxisLabel":"%",` add the unit to x-axis
+
+`"xAxisScale":[0,50],` sets the range for the x-axis. Other options include `auto_zero_max` or `auto_min_max`
+
+`"barHeight_sm_md_lg" : [60,70,80]` sets the dimensions for the chart height for the small, medium and large views. 
+            "barHeight_sm_md_lg" : [60,70,80]
+
