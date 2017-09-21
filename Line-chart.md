@@ -26,7 +26,7 @@ It’s important to insure the date column is named exactly “date”, with a l
 
 ## config.json
 
-Open the “config.json” file.  You can open this in a text editor such as Notepad or TextEdit or download a code editor such as Dreamweaver, Brackets or Sublime Text 2.
+Open the “config.json” file.  You can open this in a text editor such as Notepad++ or TextEdit or download a code editor such as Atom, Dreamweaver, Brackets or Sublime Text 2.
 
 ### essentials
 These contain the main variables which the chart will need and will possibly need changing for each new chart.
