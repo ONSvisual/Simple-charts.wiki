@@ -53,7 +53,7 @@ These are the labels for the legend.
 ```
 Tell what words to make the source and where to link that too. 
 
-Annotation can be added in `annotationChart` with `annotationBullet` for annotation that appear as bullet points in the mobile view. Use double spaces to cause a line break. `annotationXY` tell where to plot the annotations and take an array of a x-position, y-position. `annotationAlign` tells it how to align the annotation and takes the same options as [text-anchor](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/text-anchor) attribute of SVG. In total this could look like
+Annotation can be added in `annotationChart` with `annotationBullet` for annotation that appear as bullet points in the mobile view. Use double spaces to cause a line break. `annotationXY` tells where to plot the annotations and take an array of a x-position, y-position. `annotationAlign` tells it how to align the annotation and takes the same options as [text-anchor](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/text-anchor) attribute of SVG. In total this could look like
 ```
 "annotationChart": ["The proportion of spending on each education category  has remained broadly stable over the past five years"],
 "annotationBullet": ["annotationBullet1"],
@@ -67,5 +67,4 @@ Circles can be added by setting `circles` to be true. `annotationCXCY` then take
 `"xAxisScale":[0,50],` sets the range for the x-axis. Other options include `auto_zero_max` or `auto_min_max`
 
 `"barHeight_sm_md_lg" : [60,70,80]` sets the dimensions for the chart height for the small, medium and large views. 
-            "barHeight_sm_md_lg" : [60,70,80]
 
