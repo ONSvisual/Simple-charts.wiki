@@ -38,7 +38,9 @@ where data.csv is the name of the data file, must be in csv form
 "colour_palette": [ "#274796" , "pink", "#E73F40", "#7BCAE2" ],
 ```
 specifies the colour to draw the bars. See the [Style.ons on colour](https://style.ons.gov.uk/category/data-visualisation/using-colours/) for guidance. 
-`"dateFormat":"%Y-%y",` Tell the chart what format to expect the numbers in the csv to be interpreted at dates.
+
+`"dateFormat":"%Y-%y",` Tell the chart what format to expect the numbers in the csv to be interpreted at dates.see the D3 wiki about time formatting.
+
 ```
 "legendLabels" :[ "Education for under-fives" , "Primary education" , "Secondary education" , "Tertiary education" ],
 ```
