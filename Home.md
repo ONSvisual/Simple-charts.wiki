@@ -6,3 +6,4 @@ Here you more information on how to use each of the templates
 - [Vertical clustered bar chart](https://github.com/ONSvisual/Simple-charts/wiki/Vertical-Clustered-Bar-Chart)
 - [Donut chart](https://github.com/ONSvisual/Simple-charts/wiki/Donut-Chart)
 - [Regional bar map](https://github.com/ONSvisual/Simple-charts/wiki/Regional-bar-map)
+- [Simple bar horizontal](https://github.com/ONSvisual/Simple-charts/wiki/Simple-bar-horizontal)
