@@ -8,3 +8,4 @@ Here you more information on how to use each of the templates
 - [Regional bar map](https://github.com/ONSvisual/Simple-charts/wiki/Regional-bar-map)
 - [Simple bar horizontal](https://github.com/ONSvisual/Simple-charts/wiki/Simple-bar-horizontal)
 - [Simple bar vertical](https://github.com/ONSvisual/Simple-charts/wiki/Simple-bar-vertical)
+- [Stacked bar horizontal](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-bar-horizontal)
