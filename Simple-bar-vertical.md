@@ -69,7 +69,7 @@ sets the margin for the three view sizes.
 ```
 "aspectRatio_sm" : [16,13],
 "aspectRatio_md" : [16,12],
-"aspectRatio_lg" : [16,10],,
+"aspectRatio_lg" : [16,10],
 ```
 sets the aspect ratio for the three view sizes. 
 
