@@ -34,9 +34,7 @@ These contain the main variables which the chart will need and will possibly nee
 where data.csv is the name of the data file, must be in csv form
 
 `"colour_palette": [ "#274796"]` sets the colour of the bars
-        
-`"dateFormat":"%Y",` set the time format for the annotations. See the [D3 wiki on time format](https://github.com/d3/d3/wiki/time-formatting) for more details.
-        
+      
 ```       
 "sourceText":["Labour Market Statistics, February 2015, Table A02"],
 "sourceURL":["http://www.ons.gov.uk/ons/publications/re-reference-tables.html?edition=tcm%3A77-350752"],
