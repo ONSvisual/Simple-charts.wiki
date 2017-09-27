@@ -10,3 +10,4 @@ Here you more information on how to use each of the templates
 - [Simple bar vertical](https://github.com/ONSvisual/Simple-charts/wiki/Simple-bar-vertical)
 - [Stacked bar horizontal](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-bar-horizontal)
 - [Stacked bar vertical](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-bar-vertical)
+- [Tie fighter](https://github.com/ONSvisual/Simple-charts/wiki/Tie-Fighter-chart)
