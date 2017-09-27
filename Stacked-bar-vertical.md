@@ -56,10 +56,13 @@ Circle annotation can be set if `circles` is true and `annotationCXCY` specifies
 "annotationCXCY":[["Rail","68.4"]],
 ```
 
-`"yAxisLabel":"%",`set the label of the x axis
-`"yAxisScale":"auto_zero_max",` set the scale of the x axis. Can be set manually. `auto_min_max` cannot be used here. 
+`"yAxisLabel":"%",`sets the label of the x axis
+
+`"yAxisScale":"auto_zero_max",` sets the scale of the x axis. Can be set manually. `auto_min_max` cannot be used here. 
+
 `"yAxisBreak": true,` if true, draw the symbol for a shortened axis.
-`"yAxisBreak_sm_md_lg": [65,65,65]` set the width of the chart in the three different sizes.
+
+`"yAxisBreak_sm_md_lg": [65,65,65]` sets the width of the chart in the three different sizes.
 
 ### optional
 
