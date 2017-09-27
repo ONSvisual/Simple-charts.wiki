@@ -32,7 +32,7 @@ These contain the main variables which the chart will need and will possibly nee
 ```
 where data.csv is the name of the data file, must be in csv form
 
-`"dateFormat":"",` set the time format for reading the data and annotations. See the [D3 wiki on time format](https://github.com/d3/d3/wiki/time-formatting) for more details. Can be set to blank if dealing with non time groups in the data. 
+`"dateFormat":"",` sets the time format for reading the data and annotations. See the [D3 wiki on time format](https://github.com/d3/d3/wiki/time-formatting) for more details. Can be set to blank if dealing with non time groups in the data. 
 
 `"legendLabels" : ["Under occupied","Standard occupied","Over occupied"],` specifies the text for the legend.
 
@@ -56,10 +56,13 @@ Circle annotation can be set if `circles` is true and `annotationCXCY` specifies
 "annotationCXCY":[["60","Social  rented"]],
 ```
 
-`"xAxisLabel":"%",`set the label of the x axis
-`"xAxisScale":"auto_zero_max",` set the scale of the x axis. Can be set manually. `auto_min_max` cannot be used here. 
+`"xAxisLabel":"%",`sets the label of the x axis
+
+`"xAxisScale":"auto_zero_max",` sets the scale of the x axis. Can be set manually. `auto_min_max` cannot be used here.
+ 
 `"xAxisBreak": true,` if true, draw the symbol for a shortened axis.
-`"xAxisBreak_sm_md_lg": [65,65,65]` set the width of the chart in the three different sizes.
+
+`"xAxisBreak_sm_md_lg": [65,65,65]` sets the width of the chart in the three different sizes.
 
 ### optional
 
