@@ -22,7 +22,7 @@ Save your data in csv form of the following format:
 
 ## config.json
 
-Open the “config.json” file.  You can open this in a text editor such as Notepad++ or TextEdit or download a code editor such as Atom, Dreamweaver, Brackets or Sublime Text 2.
+Open the “config.json” file.  You can open this in a text editor such as Notepad++ or TextEdit or download a code editor such as Atom, Dreamweaver, Brackets or Sublime Text.
 
 ### essentials
 These contain the main variables which the chart will need and will possibly need changing for each new chart.
@@ -54,7 +54,7 @@ Annotations can be set using the above options. `annotationChart` lists the word
 
 `"xAxisLabel":"Amount", sets the label for the x axis
 `"yAxisLabel":"Regions and Countries",`sets the label of the y axis
-`"xAxisScale":"auto_zero_max",` sets the scale of the x axis. Can be set manually as an array of values or `auto_zero_max` or `auto_min_max`.
+`"xAxisScale":` sets the scale of the x axis. Can be set manually as an array of values e.g. [0,95] or `auto_zero_max` or `auto_min_max`.
 
 ### optional
 
@@ -74,8 +74,7 @@ sets the aspect ratio for the three view sizes.
 
 `"mobileBreakpoint" : 610,` sets the width for the mobile/small view. 
 
-```"x_num_ticks_sm_md_lg" : [6,8,10],```
-sets the preference for the number of ticks on the x axis.
+`"x_num_ticks_sm_md_lg" : [6,8,10],`sets the preference for the number of ticks on the x axis.
 
 A centre line can be set at a set by setting `centre_line` to true and plotted at `centre_line_value` with
 ```
