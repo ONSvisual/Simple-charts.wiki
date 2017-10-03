@@ -35,7 +35,7 @@ where data.csv is the name of the data file, must be in csv form
 
 `"colour_palette": [ "#274796"]` sets the colour of the bars
         
-`"dateFormat":"%Y",` set the time format for the annotations. See the [D3 wiki on time format](https://github.com/d3/d3/wiki/time-formatting) for more details.
+`"dateFormat":"%Y",` set the time format for the annotations. See the [D3 wiki on time format](https://github.com/d3/d3/wiki/time-formatting) for more details. Set the date format to blank if you want to not use dates as the names of your bars. 
         
 ```       
 "sourceText":["Labour Market Statistics, February 2015, Table A02"],
