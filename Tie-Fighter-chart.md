@@ -51,6 +51,7 @@ The source text and link is set with the above options.
 ```
 Annotations can be set using the above options. `annotationChart` lists the words to display on the annotation. `annotationBullet` is the words listed as a bullet point in the small version of the graph.`annotationXY` specifies the x and y position of the annotation. `annotationAlign` sets the [text-anchor](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/text-anchor) attribute of the annotation.
 
+Set `minmaxonly` to `true` if you only want to display the min and max values from the data. The colours will be taken from the `colour_palette` array. This could be useful for example for showing values at two different snapshots.
 
 `"xAxisLabel":"Amount", sets the label for the x axis
 `"yAxisLabel":"Regions and Countries",`sets the label of the y axis
@@ -81,4 +82,3 @@ A centre line can be set at a set by setting `centre_line` to true and plotted a
 "centre_line" : false,
 "centre_line_value" : 0
 ```
-A centre line is automatically drawn at 0 if the data drops below zero.
