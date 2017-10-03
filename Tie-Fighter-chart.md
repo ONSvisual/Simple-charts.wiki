@@ -53,6 +53,8 @@ Annotations can be set using the above options. `annotationChart` lists the word
 
 Set `minmaxonly` to `true` if you only want to display the min and max values from the data. The colours will be taken from the `colour_palette` array. This could be useful for example for showing values at two different snapshots.
 
+`arrows` can be used to draw arrows on the lines. `start` draws it at the beginning of the line going left, useful for decreasing amounts. `end` draws it at the end of the line going right, useful for increasing amounts. `both` draws both arrows, could be used to show the value of a change with an annotation.
+
 `"xAxisLabel":"Amount", sets the label for the x axis
 `"yAxisLabel":"Regions and Countries",`sets the label of the y axis
 `"xAxisScale":` sets the scale of the x axis. Can be set manually as an array of values e.g. [0,95] or `auto_zero_max` or `auto_min_max`.
