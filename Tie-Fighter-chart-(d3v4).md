@@ -1,4 +1,7 @@
-![screenshot-2017-9-27 screenshot 2](https://user-images.githubusercontent.com/2945099/30933398-5acaffc2-a3c2-11e7-8619-b1df924b7a09.png)
+![screenshot-2017-10-11 screenshot](https://user-images.githubusercontent.com/2945099/31428358-67fedc7c-ae62-11e7-8fc2-33544e487922.png)
+
+For this chart, make sure you're using the d3v4 branch of simple-charts.
+
 The files for each chart should be of the following format:
 
 ![image1](https://user-images.githubusercontent.com/2945099/30038486-1e58ac22-91bd-11e7-8356-96fd6a65c33d.png)
