@@ -1,5 +1,6 @@
 ![screenshot-2017-10-16 top 100 baby names 2017](https://user-images.githubusercontent.com/2945099/31634699-4cc78946-b2bc-11e7-93db-bd83b95f64d7.png)
 
+## Usage
 This template is used in [baby names](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/bulletins/babynamesenglandandwales/2016#the-number-of-different-baby-names-in-2016). 
 
 ## Features
