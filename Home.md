@@ -11,3 +11,5 @@ Here you more information on how to use each of the templates
 - [Stacked bar horizontal](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-bar-horizontal)
 - [Stacked bar vertical](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-bar-vertical)
 - [Tie fighter](https://github.com/ONSvisual/Simple-charts/wiki/Tie-Fighter-chart)
+- [Tie fighter d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Tie-Fighter-chart-(d3v4))
+- [Multiline d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Multiline-(d3v4))
