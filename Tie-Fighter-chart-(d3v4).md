@@ -2,6 +2,18 @@
 
 For this chart, make sure you're using the d3v4 branch of simple-charts.
 
+## Data
+This template is good for data that has
+
+- Distribution
+
+It's good at generalising series extremes (min-max, 10-90th pencentile) and averages (mean, median). 
+
+## Usage
+This template is used in 
+- [Gender Pay Gap explorer](https://visual.ons.gov.uk/explore-the-gender-pay-gap-and-test-your-knowledge/)
+
+## File structure
 The files for each chart should be of the following format:
 
 ![image1](https://user-images.githubusercontent.com/2945099/30038486-1e58ac22-91bd-11e7-8356-96fd6a65c33d.png)
