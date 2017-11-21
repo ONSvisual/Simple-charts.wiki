@@ -13,3 +13,4 @@ Here you more information on how to use each of the templates
 - [Tie fighter](https://github.com/ONSvisual/Simple-charts/wiki/Tie-Fighter-chart)
 - [Tie fighter d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Tie-Fighter-chart-(d3v4))
 - [Multiline d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Multiline-(d3v4))
+- [Difference Line d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Difference-Line-d3v4)
