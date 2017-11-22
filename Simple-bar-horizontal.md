@@ -33,7 +33,7 @@ These contain the main variables which the chart will need and will possibly nee
 ```
 where data.csv is the name of the data file, must be in csv form
 
-`"colour_palette": [ "#274796"]` sets the colour of the bars
+`"colour_palette": [ "#274796"]` sets the colour of the bars. `"negative_colour":["#D32F2F"]` set the colour of bars if they are negative.
       
 ```       
 "sourceText":["Labour Market Statistics, February 2015, Table A02"],
