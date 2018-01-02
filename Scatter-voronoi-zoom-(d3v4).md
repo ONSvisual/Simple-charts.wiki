@@ -63,7 +63,8 @@ Rectangle annotations are added using `rectannotations`. The `x` and `y` specify
               "height":5000,
               "colour":"grey",
               "opacity":0.1
-            }```
+            }
+```
 
 To add more rectangles, add more `{}` in the `[]` array.
 
@@ -74,7 +75,8 @@ Text annotations are specified in `textAnnotations`. You specific the `x` and `y
                 "x":1000,
                 "y":4000,
                 "text":"example annotation text"
-              }```
+              }
+```
 
 The axis labels are set with `yAxisLabel` and `xAxisLabel`. These are also used in the tooltip.
 
