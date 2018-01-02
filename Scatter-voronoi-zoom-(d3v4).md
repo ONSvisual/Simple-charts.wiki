@@ -53,7 +53,28 @@ Add text that will be used as a source, the data used with the date published an
 Link to source 
 
 ```"sourceURL":["http://www.ons.gov.uk/ons/publications/re-reference-tables.html?edition=tcm%3A77-350752"],```
-        
+
+Rectangle annotations are added using `rectannotations`. The `x` and `y` specify the top right position in data. The `width` and `height` are also specified in unit of data not pixel. The colour and opacity are also specified here.
+```
+"rectannotations":[{
+              "x":0,
+              "y":5000,
+              "width":5000,
+              "height":5000,
+              "colour":"grey",
+              "opacity":0.1
+            }```
+
+To add more rectangles, add more `{}` in the `[]` array.
+
+Text annotations are specified in `textAnnotations`. You specific the `x` and `y` position of the text and then the text to display.
+
+```
+"textAnnotations":[{
+                "x":1000,
+                "y":4000,
+                "text":"example annotation text"
+              }```
 
 The axis labels are set with `yAxisLabel` and `xAxisLabel`. These are also used in the tooltip.
 
