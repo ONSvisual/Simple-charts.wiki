@@ -15,3 +15,4 @@ Here you more information on how to use each of the templates
 - [Multiline d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Multiline-(d3v4))
 - [Difference Line d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Difference-Line-d3v4)
 - [Stacked Area Chart d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-Area-Chart-d3v4)
+- [Scatter plot d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Scatter-voronoi-zoom-(d3v4))
