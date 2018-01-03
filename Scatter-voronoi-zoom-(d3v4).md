@@ -78,6 +78,10 @@ Text annotations are specified in `textAnnotations`. You specific the `x` and `y
               }
 ```
 
+`textAnnotationWrap` sets the wrapping length for the annotation text.
+
+`d3AnnotationWrap` sets the wrapping length for the annotation that comes on with hover.
+
 The axis labels are set with `yAxisLabel` and `xAxisLabel`. These are also used in the tooltip.
 
 Choose how the axes are drawn, auto_min_max is the default – this chooses the minimum and maximum values of the x and y axis automatically. Leave `AxisScale` blank if you want to manually specify the axis ranges using `xAxisScale` and `yAxisScale`.
