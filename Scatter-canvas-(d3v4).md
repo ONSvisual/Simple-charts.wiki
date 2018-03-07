@@ -119,6 +119,14 @@ The top left and bottom right corners of the rectangle are set with `annotateRec
 "rectColor_opcty" : [["#ABCDEF", 0.2], ["#888", 0.4]]
 ```
 
+## Hard coded bits
+Because this chart uses canvas some bits can't be changed from the config. These are listed below
+
+- Dot colour
+Set in `context.fillStyle = "#3B7A9E";`
+
+- Dot opacity
+Set in `context.globalAlpha= 0.25;`
 
 Check final chart on as many browsers as possible (Firefox, IE, Chrome and Safari) and at the three window sizes. Also check on ipads, iphone and android phones (as owned in team).
 
