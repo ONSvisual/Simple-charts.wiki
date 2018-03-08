@@ -5,7 +5,7 @@ This chart is good for
 - Correlation
 
 # Usage
-This template was used in [....](https://www.ons.gov.uk)
+This template was used in [Research Outputs: Estimating internal migration in England and Wales, year ending June 2016](https://www.ons.gov.uk/census/censustransformationprogramme/administrativedatacensusproject/administrativedatacensusresearchoutputs/sizeofthepopulation/researchoutputsestimatinginternalmigrationinenglandandwalesyearendingjune2016#what-do-our-outputs-show)
 
 # Instructions for creating a scatter plot
 
