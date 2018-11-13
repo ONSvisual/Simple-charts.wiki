@@ -26,11 +26,13 @@ If you’re making several charts they can share the same “lib” file as foll
 
 ## Data file
 The data should be in the following format
-|yvals|NE|NW|YR|
-|---|---|---|---|
-|Construction|12|45|145|
-|Telecoms|12|38|101|
-|Research|43|97|125|
+| yvals        | NE   | NW   | YR   |
+| ------------ | ---- | ---- | ---- |
+| Construction | 463  | 754  | 635  |
+| Telecoms     | 342  | 375  | 654  |
+| Research     | 435  | 457  | 297  |
+
+The yvals set the labels for the horizontal rows. The column titles are used to title the columns in the heatmap.
 
 
 ## config.json
