@@ -26,6 +26,7 @@ If you’re making several charts they can share the same “lib” file as foll
 
 ## Data file
 The data should be in the following format
+
 | yvals        | NE   | NW   | YR   |
 | ------------ | ---- | ---- | ---- |
 | Construction | 463  | 754  | 635  |
