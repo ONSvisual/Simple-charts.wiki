@@ -68,6 +68,8 @@ Annotations can be set using the above options. `annotationChart` lists the word
 
 Set `minmaxonly` to `true` if you only want to display the min and max values from the data. The colours will be taken from the `colour_palette` array. This could be useful for example for showing values at two different snapshots.
 
+`"tooltip":true` sets a tooltip to be displayed on hovering over the dots. Note if you include the median values in the csv but not display them, they'll still show up in as tooltip. You'll need to delete that column from the dataset.
+
 `arrows` can be used to draw arrows on the lines. `start` draws it at the beginning of the line going left, useful for decreasing amounts. `end` draws it at the end of the line going right, useful for increasing amounts. `both` draws both arrows, could be used to show the value of a change with an annotation.`lowtohigh` automatically puts arrows on depending on whether column 2 is higher than column 1. `hightolow` automatically puts arrows on depending on whether column 1 is higher than column 2. These last two options are useful for changes in time, e.g some regions go up over time and some regions go down. 
 
 `"xAxisLabel":"Amount", sets the label for the x axis
