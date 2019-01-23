@@ -18,3 +18,4 @@ Here you more information on how to use each of the templates
 - [Scatter plot d3v4](https://github.com/ONSvisual/Simple-charts/wiki/Scatter-voronoi-zoom-(d3v4))
 - [Quiz](https://github.com/ONSvisual/Simple-charts/wiki/Quiz)
 - [Slope chart](https://github.com/ONSvisual/Simple-charts/wiki/Slope-chart-(d3v4))
+- [Heat map](https://github.com/ONSvisual/Simple-charts/wiki/Heat-map)
