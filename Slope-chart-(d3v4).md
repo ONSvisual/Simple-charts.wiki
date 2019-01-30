@@ -94,6 +94,7 @@ The data file skips 3 in the Rank columns, and uses `ifRankCustomRank` to use th
 
 ## Slope chart with values and ranks
 The y axis is only set once so to set the circle in the right place, you'll have to put the data values in ranks, and use custom ranks. 
+
 | name | leftValue|rightValue|leftRank|rightRank|leftCustomRank|rightCustomRank| 
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |------------- |
 | A |  100 | 450  |  100 |  450|   1|   4|
