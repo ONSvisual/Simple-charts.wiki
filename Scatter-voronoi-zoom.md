@@ -5,7 +5,9 @@ This chart is good for
 - Correlation
 
 # Usage
-This template was used in [Research Outputs: Estimating internal migration in England and Wales, year ending June 2016](https://www.ons.gov.uk/census/censustransformationprogramme/administrativedatacensusproject/administrativedatacensusresearchoutputs/sizeofthepopulation/researchoutputsestimatinginternalmigrationinenglandandwalesyearendingjune2016#what-do-our-outputs-show)
+This template was used in 
+- [Research Outputs: Estimating internal migration in England and Wales, year ending June 2016](https://www.ons.gov.uk/census/censustransformationprogramme/administrativedatacensusproject/administrativedatacensusresearchoutputs/sizeofthepopulation/researchoutputsestimatinginternalmigrationinenglandandwalesyearendingjune2016#what-do-our-outputs-show)
+- [Regional and sub-regional productivity in the UK: February 2019](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/articles/regionalandsubregionalproductivityintheuk/february2019)
 
 # Instructions for creating a scatter plot
 
