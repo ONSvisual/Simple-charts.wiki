@@ -8,7 +8,9 @@ This template is useful for data that has the following relations
 It's good for data that has several dimensions with patterns in two dimensions. The values from the third are the least important and used for colour.
 
 ## Usage
-This chart was used in [Estimating the value of service exports abroad from different parts of the UK: 2011 to 2016](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/compendium/economicreview/july2018/inclusivegrowthmeasuresandtrends#regional-analysis).
+This chart was used in 
+- [Estimating the value of service exports abroad from different parts of the UK: 2011 to 2016](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/compendium/economicreview/july2018/inclusivegrowthmeasuresandtrends#regional-analysis).
+- [Energy, goods and services used by UK businesses: 2016](https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/energygoodsandservicesusedbyukbusinesses/2016)
 
 ## File structure
 
