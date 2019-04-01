@@ -38,4 +38,7 @@ where data.csv is the name of the data file, must be in csv form.
 "legendXAnnotation" : "% of total value of service exports",
 "legendYAnnotation" : "total value of service exports",
 ```
+set the explainers for x and y axis on the legend.
+
+
 
