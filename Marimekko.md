@@ -51,7 +51,27 @@ set the explainers for x and y axis on the legend (see below).
 ```
 The source text and link is set with the above options.
 
-`"xAxisLabel":"%",`sets the label of the x axis
+`"xAxisLabel":"%",`sets the label of the x axis. 
+
+### optional
+
+```
+"margin_sm": [20, 50, 35, 130],
+"margin_md": [20, 80, 35, 155],
+"margin_lg": [20, 80, 35, 155],
+```
+sets the margin for the three view sizes. 
+
+```
+"aspectRatio_sm" : [1,4],
+"aspectRatio_md" : [16,20],
+"aspectRatio_lg" : [16,16],
+```
+sets the aspect ratio for the three view sizes. 
+
+`"mobileBreakpoint" : 610,` sets the width for the mobile/small view. 
+
+`"x_num_ticks_sm_md_lg" : [4,4,4],` set the preference for the number of ticks on the x axis.
 
 
 
