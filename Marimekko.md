@@ -14,7 +14,7 @@ If you’re making several charts they can share the same “lib” file as foll
 Save your data in csv form of the following format: 
 
 | group | Financial| Real estate, professional, scientific and technical| Travel| Information and communication
-| ------------- | ------------- |------------- | ------------- |
+| ------------- | ------------- |------------- | ------------- | ------------- |
 |Greater Manchester CA|1406 |1014 |887 |506 |
 |Edinburgh and South East Scotland CR|1981 |449 |1516 |520 |
 |West Midlands CA|1858 |526 |909 |339 |
