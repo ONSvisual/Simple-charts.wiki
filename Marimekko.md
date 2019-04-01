@@ -19,3 +19,10 @@ Save your data in csv form of the following format:
 |Edinburgh and South East Scotland CR|1981 |449 |1516 |520 |
 |West Midlands CA|1858 |526 |909 |339 |
 |Glasgow CR|1554 |568 |435 |287 |
+
+## config.json
+
+Open the “config.json” file.  You can open this in a text editor such as Notepad++ or TextEdit or download a code editor such as Atom, Dreamweaver, Brackets or Sublime Text 2.
+
+### essentials
+These contain the main variables which the chart will need and will possibly need changing for each new chart.
