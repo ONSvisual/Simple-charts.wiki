@@ -38,7 +38,12 @@ where data.csv is the name of the data file, must be in csv form.
 "legendXAnnotation" : "% of total value of service exports",
 "legendYAnnotation" : "total value of service exports",
 ```
-set the explainers for x and y axis on the legend.
+set the explainers for x and y axis on the legend (see below).
+`legend image`
+
+`"colour_palette" : ["#8165a6", "#3f0057", "#c3c9f4", "#60327e", "#a297cd", "#ccc", "#ccc", "#ccc"],` specifies colours for each bar.
+
+
 
 
 
