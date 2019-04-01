@@ -43,7 +43,7 @@ set the explainers for x and y axis on the legend (see below).
 
 `"colour_palette" : ["#8165a6", "#3f0057", "#c3c9f4", "#60327e"],` specifies colours for each bar.
 
-' "cat_hover" : ["Greater Manchester Combined Authority", "Edinburgh and South East Scotland City Region", "West Midlands Combined Authority", "Glasgow City Region"], ' sets the text of the category displayed in the hover over tooltip. These have to be in the same order as they are in the csv file.
+`"cat_hover" : ["Greater Manchester Combined Authority", "Edinburgh and South East Scotland City Region", "West Midlands Combined Authority", "Glasgow City Region"],` sets the text of the category displayed in the hover over tooltip. These have to be in the same order as they are in the csv file.
 
 
 
