@@ -26,3 +26,7 @@ Open the “config.json” file.  You can open this in a text editor such as Not
 
 ### essentials
 These contain the main variables which the chart will need and will possibly need changing for each new chart.
+```
+"graphic_data_url": "data.csv",
+```
+where data.csv is the name of the data file, must be in csv form
