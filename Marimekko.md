@@ -34,6 +34,8 @@ where data.csv is the name of the data file, must be in csv form.
 
 `"legendLabels" : ["Financial","Real estate, professional, scientific and technical", "Travel", "Information and communication"],` specifies the text for the legend.
 
-` "legendXAnnotation" : "% of total value of service exports",
-"legendYAnnotation" : "total value of service exports",`
+```
+"legendXAnnotation" : "% of total value of service exports",
+"legendYAnnotation" : "total value of service exports",
+```
 
