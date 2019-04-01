@@ -13,8 +13,9 @@ If you’re making several charts they can share the same “lib” file as foll
 ## Data file
 Save your data in csv form of the following format: 
 
-| group | Under occupied| Just right|Over occupied|
+|group|Financial|Real estate, professional, scientific and technical|Travel|Information and communication|
 | ------------- | ------------- |------------- | ------------- |
-|Owner  occupied|82.7	|15.1	|2.3|
-|Private  rented|49.5	|41.9	|8.6|
-|Social  rented	|39.4	|51.9	|8.7|
+|Greater Manchester CA||||
+|Edinburgh and South East Scotland CR||||
+|West Midlands CA||||
+|Glasgow CR||||
