@@ -13,7 +13,7 @@ If you’re making several charts they can share the same “lib” file as foll
 ## Data file
 Save your data in csv form of the following format: 
 
-|group|Financial|Real estate, professional, scientific and technical|Travel|Information and communication|
+| group |Financial|Real estate, professional, scientific and technical|Travel|Information and communication|
 | ------------- | ------------- |------------- | ------------- |
 |Greater Manchester CA||||
 |Edinburgh and South East Scotland CR||||
