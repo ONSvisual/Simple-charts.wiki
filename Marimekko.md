@@ -45,6 +45,16 @@ set the explainers for x and y axis on the legend (see below).
 
 `"cat_hover" : ["Greater Manchester Combined Authority", "Edinburgh and South East Scotland City Region", "West Midlands Combined Authority", "Glasgow City Region"],` sets the text of the category displayed in the hover over tooltip. These have to be in the same order as they are in the csv file.
 
+```       
+"sourceText":["Office for National Statistics"],
+"sourceURL":["http://www.ons.gov.uk"],
+```
+The source text and link is set with the above options.
+
+`"xAxisLabel":"%",`sets the label of the x axis
+
+
+
 
 
 
