@@ -40,7 +40,7 @@ where data.csv is the name of the data file, must be in csv form.
 "legendYAnnotation" : "total value of service exports",
 ```
 set the explainers for x and y axis on the legend (see below).
-`legend image`
+![image](https://user-images.githubusercontent.com/5416636/55392121-8e8f6a00-5532-11e9-9cb5-73d557ec258a.png)
 
 `"colour_palette" : ["#8165a6", "#3f0057", "#c3c9f4", "#60327e"],` specifies colours for each bar.
 
