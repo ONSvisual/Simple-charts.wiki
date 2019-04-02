@@ -1,4 +1,4 @@
-`Marimekko image`
+![image](https://user-images.githubusercontent.com/5416636/55391928-32c4e100-5532-11e9-8dcc-61a59a12fbdb.png)
 
 This [chart type](https://www.ft.com/content/3ee98782-9149-11e7-a9e6-11d2f0ebb7f0) shows both the magnitude (y axis) and and part-to-whole relationship (x axis) simultaneously.
 The file for each chart should be of the following format:
