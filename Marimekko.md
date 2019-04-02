@@ -3,13 +3,15 @@
 This [chart type](https://www.ft.com/content/3ee98782-9149-11e7-a9e6-11d2f0ebb7f0) shows both the magnitude (y axis) and and part-to-whole relationship (x axis) simultaneously.
 The file for each chart should be of the following format:
 
-`Folder structure image`
+![image1](https://user-images.githubusercontent.com/2945099/30038486-1e58ac22-91bd-11e7-8356-96fd6a65c33d.png)
 
 The config file contains all the variables which you can adjust. Data.csv contains the data for your graph. The lib folder contains javascript libraries used. You'll also need the images folder.
 
 If you’re making several charts they can share the same “lib” file as follows
 
-`Several charts folder structure`
+![image2](https://user-images.githubusercontent.com/2945099/30038487-1e5cae94-91bd-11e7-9081-0ddaada98876.png)
+![image3](https://user-images.githubusercontent.com/2945099/30038489-1e5d9f70-91bd-11e7-8ca6-8456a303b9da.png)
+![image4](https://user-images.githubusercontent.com/2945099/30038488-1e5d650a-91bd-11e7-9746-3b1acf695c96.png)
 
 ## Data file
 Save your data in csv form of the following format: 
@@ -40,6 +42,7 @@ where data.csv is the name of the data file, must be in csv form.
 "legendYAnnotation" : "total value of service exports",
 ```
 set the explainers for x and y axis on the legend (see below).
+
 ![image](https://user-images.githubusercontent.com/5416636/55392121-8e8f6a00-5532-11e9-9cb5-73d557ec258a.png)
 
 `"colour_palette" : ["#8165a6", "#3f0057", "#c3c9f4", "#60327e"],` specifies colours for each bar.
