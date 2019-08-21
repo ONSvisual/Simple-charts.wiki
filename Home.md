@@ -16,6 +16,6 @@ Here you more information on how to use each of the templates
 - [Stacked Area Chart](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-Area-Chart-d3v4)
 - [Scatter plot](https://github.com/ONSvisual/Simple-charts/wiki/Scatter-voronoi-zoom-(d3v4))
 - [Quiz](https://github.com/ONSvisual/Simple-charts/wiki/Quiz)
-- [Slope chart](https://github.com/ONSvisual/Simple-charts/wiki/Slope-chart-(d3v4))
+- [Slope chart](https://github.com/ONSvisual/Simple-charts/wiki/Slope-chart)
 - [Heat map](https://github.com/ONSvisual/Simple-charts/wiki/Heat-map)
 - [Marimekko](https://github.com/ONSvisual/Simple-charts/wiki/Marimekko)
