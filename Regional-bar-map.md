@@ -67,7 +67,7 @@ The bar chart can be annotated by changing the following
 
 ### optional
 `"display_average": "yes",` draws a line on the scale and bar chart for the average value which is specified in `"average": 2.1,`. If you don't want the average leave blank.
-
+`average_label` sets the text to display on the key for the average.
 ```
 "margin_sm": [25, 20, 35, 115],
 "margin_md": [25, 20, 35, 115],
