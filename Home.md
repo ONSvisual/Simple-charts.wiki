@@ -10,7 +10,7 @@ Here you more information on how to use each of the templates
 - [Simple bar vertical](https://github.com/ONSvisual/Simple-charts/wiki/Simple-bar-vertical)
 - [Stacked bar horizontal](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-bar-horizontal)
 - [Stacked bar vertical](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-bar-vertical)
-- [Tie fighter](https://github.com/ONSvisual/Simple-charts/wiki/Tie-Fighter-chart-(d3v4))
+- [Tie fighter](https://github.com/ONSvisual/Simple-charts/wiki/Tie-Fighter-chart)
 - [Multiline](https://github.com/ONSvisual/Simple-charts/wiki/Multiline-(d3v4))
 - [Difference Line](https://github.com/ONSvisual/Simple-charts/wiki/Difference-Line-d3v4)
 - [Stacked Area Chart](https://github.com/ONSvisual/Simple-charts/wiki/Stacked-Area-Chart-d3v4)
