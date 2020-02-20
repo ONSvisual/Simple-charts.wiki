@@ -1,11 +1,11 @@
-![screenshot-2017-10-11 screenshot](https://user-images.githubusercontent.com/2945099/31428358-67fedc7c-ae62-11e7-8fc2-33544e487922.png)
+![image](https://user-images.githubusercontent.com/2945099/74931367-5e191e80-53d7-11ea-9d95-a89c45cef107.png)
 
-For this chart, make sure you're using the d3v4 branch of simple-charts.
 
 ## Data
 This template is good for data that has
 
 - Distribution
+- Change over time
 
 It's good at generalising series extremes (min-max, 10-90th pencentile) and averages (mean, median). 
 
@@ -35,6 +35,7 @@ Save your data in csv form of the following format:
 |North East|87	|110|101|
 |Wales|56|120|102|
 
+The template matches on column names so ensure they match.
 ## config.json
 
 Open the “config.json” file.  You can open this in a text editor such as Notepad++ or TextEdit or download a code editor such as Atom, Dreamweaver, Brackets or Sublime Text.
@@ -46,17 +47,13 @@ These contain the main variables which the chart will need and will possibly nee
 ```
 where data.csv is the name of the data file, must be in csv form.
 
-`"dateFormat":"",` set the time format for reading the data and annotations. See the [D3 wiki on time format](https://github.com/d3/d3/wiki/time-formatting) for more details. Can be set to blank if dealing with non time groups in the data. 
-
 `"legendLabels" : ["median","min / max"],` specifies the text for the legend.
-`"legendStyle"` can be `"rect"` or left blank for thin lines.
-`"colour_palette": [ "#274796" , "#E73F40"]` specifies the colour for the legend.
+`"colour_palette": [ "#274796" , "#E73F40"]` specifies the colour for the legend and the dots. If `minmaxonly` is set to `true` then the colours specify the imin and imax columns. If `minmaxonly` is set to `false` then both the imin and imax are the same colour and the median dot uses the second colour.
 
 ```       
-"sourceText":["Labour Market Statistics, February 2015, Table A02"],
-"sourceURL":["http://www.ons.gov.uk/ons/publications/re-reference-tables.html?edition=tcm%3A77-350752"],
+"sourceText":["Office for National Statistics"],
 ```
-The source text and link is set with the above options.
+sets the source text.
 
 ```
 "annotationChart": ["Example annotation"],
@@ -68,7 +65,7 @@ Annotations can be set using the above options. `annotationChart` lists the word
 
 Set `minmaxonly` to `true` if you only want to display the min and max values from the data. The colours will be taken from the `colour_palette` array. This could be useful for example for showing values at two different snapshots.
 
-`"tooltip":"true"` sets a tooltip to be displayed on hovering over the dots. Note if you include the median values in the csv but not display them, they'll still show up in as tooltip. You'll need to delete that column from the dataset.
+`"tooltip":true` sets a tooltip to be displayed on hovering over the dots. Note if you include the median values in the csv but not display them, they'll still show up in as tooltip. You'll need to delete that column from the dataset.
 
 `arrows` can be used to draw arrows on the lines. `start` draws it at the beginning of the line going left, useful for decreasing amounts. `end` draws it at the end of the line going right, useful for increasing amounts. `both` draws both arrows, could be used to show the value of a change with an annotation.`lowtohigh` automatically puts arrows on depending on whether column 2 is higher than column 1. `hightolow` automatically puts arrows on depending on whether column 1 is higher than column 2. These last two options are useful for changes in time, e.g some regions go up over time and some regions go down. 
 
@@ -76,25 +73,32 @@ Set `minmaxonly` to `true` if you only want to display the min and max values fr
 `"yAxisLabel":"Regions and Countries",`sets the label of the y axis
 `"xAxisScale":` sets the scale of the x axis. Can be set manually as an array of values e.g. [0,95] or `auto_zero_max` or `auto_min_max`.
 
+`"dotsize":5` set the size of the circles on the dotplot
+
 ### optional
 
 ```
-"margin_sm": [20, 10, 55, 30],
-"margin_md": [20, 10, 45, 30],
-"margin_lg": [20, 10, 45, 30],
+"margin": {
+      "sm": {"top":35,"right":20,"bottom":5,"left":135},
+      "md": {"top":15,"right":20,"bottom":5,"left":135},
+      "lg": {"top":15,"right":20,"bottom":5,"left":135}
+    },
 ```
 sets the margin for the three view sizes. 
 
 ```
-"aspectRatio_sm" : [16,13],
-"aspectRatio_md" : [16,12],
-"aspectRatio_lg" : [16,10],
+  "aspectRatio":{
+      "sm": [4, 6],
+      "md": [3, 3],
+      "lg": [16, 10]
+    },
 ```
 sets the aspect ratio for the three view sizes. 
 
-`"mobileBreakpoint" : 610,` sets the width for the mobile/small view. 
+`"mobileBreakpoint" : 510` sets the breakpoint for for the mobile/medium view. 
+`"middleBreakpoint" : 600` sets the width for the medium/large view. 
 
-`"x_num_ticks_sm_md_lg" : [6,8,10],`sets the preference for the number of ticks on the x axis.
+`"x_num_ticks":{"sm":6,"md":8,"lg":10}` sets the preference for the number of ticks on the x axis.
 
 A centre line can be set at a set by setting `centre_line` to true and plotted at `centre_line_value` with
 ```
